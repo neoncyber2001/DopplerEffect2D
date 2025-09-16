@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://5ttrpy456sgw"]
+
+[ext_resource type="AudioStream" uid="uid://cwo805r1qs6tn" path="res://addons/dopplereffect2d/examples/DopplerDemoSaw.wav" id="1_n1bi3"]
+[ext_resource type="Script" uid="uid://2ll8spl0fqo4" path="res://addons/dopplereffect2d/scripts/DopplerEffectPlayer.gd" id="2_ibpjo"]
+
+[node name="DopplerEffectPlayer" type="AudioStreamPlayer2D" node_paths=PackedStringArray("Listener")]
+scale = Vector2(0.809106, 1.74715)
+stream = ExtResource("1_n1bi3")
+autoplay = true
+panning_strength = 1.5
+playback_type = 1
+script = ExtResource("2_ibpjo")
+Listener = NodePath("")
+PixelsPerMeter = 64.0
